@@ -36,7 +36,15 @@ If you stumbled upon my profile, feel free to reach out to me if you want to cha
 
 News
 ======
-**Dec '25**  I presented our work *Class-Dependent Miscalibration Severely Degrades Selective Prediction in Multimodal Clinical Prediction Models* at [Machine Learning for Health Symposium ML4H 2025](https://ahli.cc/ml4h/)!!.
+
+**July '26**
+- Presented our work [Do Clinical VLMs Need Dense Visual Tokens? Probing Spatial Grounding in Radiology Report Generation](https://openreview.net/pdf?id=4OpXnUZzbg) at the Mechanistic Interpretability Workshop and the Workshop on Multi-modal Foundation Models and Large Language Models for Life Sciences at ICML in Seoul, South Korea!
+
+**June '26**  
+- Attended the [Columbia Engineering and Bloomberg Machine Learning Summer School](https://cfe.columbia.edu/content/mlss2) during a beautiful summer in NYC!
+- Presented our accepted paper: [An Empirical Analysis of Calibration and Selective Prediction in Multimodal Clinical Condition Classification](https://proceedings.mlr.press/v333/lopez26a.html) at [CHIL 2026](https://chil.ahli.cc/) at Seattle's Children Hospital.
+
+**Dec '25**  I presented our work *Class-Dependent Miscalibration Severely Degrades Selective Prediction in Multimodal Clinical Prediction Models* at [Machine Learning for Health Symposium ML4H 2025](https://ahli.cc/ml4h/)!
 
 **Jul '25**  Presented our work on [Uncertainty-Aware Multimodal AI for Respiratory Shock Detection](https://drive.google.com/file/d/1VYkOLTrd-z7IqwK-hDs25J812WUl0qUo/view?usp=drive_link) at [IEEE EMBC 2025](https://embc.embs.org/2025/).
 
