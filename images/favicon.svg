@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- lettuce: ruffled outer leaves -->
+  <g fill="#2e7d32">
+    <circle cx="19" cy="33" r="13"/>
+    <circle cx="45" cy="33" r="13"/>
+    <circle cx="32" cy="21" r="14"/>
+    <circle cx="32" cy="42" r="17"/>
+    <circle cx="14" cy="44" r="8"/>
+    <circle cx="50" cy="44" r="8"/>
+  </g>
+  <g fill="#4caf50">
+    <circle cx="21" cy="34" r="9.5"/>
+    <circle cx="43" cy="34" r="9.5"/>
+    <circle cx="32" cy="24" r="10.5"/>
+    <circle cx="32" cy="42" r="13"/>
+  </g>
+  <!-- heart leaf -->
+  <path fill="#9ccc65" d="M32 19c-9 6-11 21 0 36 11-15 9-30 0-36z"/>
+  <!-- veins -->
+  <g fill="none" stroke="#f1f8e9" stroke-width="2.2" stroke-linecap="round">
+    <path d="M32 24v28"/>
+    <path d="M32 33l-5-4M32 33l5-4M32 41l-6-4.5M32 41l6-4.5"/>
+  </g>
+</svg>

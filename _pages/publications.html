@@ -1,0 +1,37 @@
+---
+title: "Publications"
+subtitle: "Also on [Google Scholar](https://scholar.google.com/citations?user=shTJDMoAAAAJ&hl=en). <strong>*</strong> denotes equal contribution."
+permalink: /publications/
+wide: true
+---
+{% include base_path %}
+{% assign pubs = site.publications | sort: "date" | reverse %}
+
+{% assign groups = "conference|Peer-reviewed papers;workshop|Workshop papers;preprint|Preprints" | split: ";" %}
+{% for g in groups %}
+  {% assign key = g | split: "|" | first %}
+  {% assign label = g | split: "|" | last %}
+  {% assign items = pubs | where: "pub_type", key %}
+  {% if items.size > 0 %}
+<section class="pub-group">
+  <h2 class="section-title">{{ label }}</h2>
+  <div class="pub-list">
+    {% for pub in items %}{% include pub-card.html pub=pub %}{% endfor %}
+  </div>
+</section>
+  {% endif %}
+{% endfor %}
+
+{% assign earlier = pubs | where: "pub_type", "earlier" %}
+{% if earlier.size > 0 %}
+<section class="pub-group">
+  <details class="earlier">
+    <summary>Earlier work (before the PhD)</summary>
+    <ul>
+      {% for pub in earlier %}
+      <li><a href="{{ pub.paperurl }}">{{ pub.title }}</a>. {{ pub.authors | replace: site.author_highlight, "<strong>L. J. Lechuga López</strong>" }}. <em>{{ pub.venue }}</em>, {{ pub.date | date: "%Y" }}.</li>
+      {% endfor %}
+    </ul>
+  </details>
+</section>
+{% endif %}

@@ -1,0 +1,14 @@
+{% include base_path %}
+{% comment %}
+  Usage (inside Liquid tags): include figure.html src="/images/papers/x/fig1.jpg" num="1" title="Bold lead-in." caption="Markdown caption" wide=true
+{% endcomment %}
+<figure class="figure{% if include.wide %} figure--wide{% endif %}"{% if include.id %} id="{{ include.id }}"{% endif %}>
+  <a href="{{ base_path }}{{ include.src }}" class="figure__zoom" title="Open full size">
+    <img src="{{ base_path }}{{ include.src }}" alt="{{ include.alt | default: include.title | default: 'Figure' | escape }}" loading="lazy">
+  </a>
+  {% if include.caption or include.title %}
+  <figcaption>
+    {% if include.num %}<strong>Figure {{ include.num }}.</strong> {% endif %}{% if include.title %}<strong>{{ include.title }}</strong> {% endif %}{{ include.caption | markdownify | remove: "<p>" | remove: "</p>" }}
+  </figcaption>
+  {% endif %}
+</figure>

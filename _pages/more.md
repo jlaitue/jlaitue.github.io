@@ -1,8 +1,7 @@
 ---
-# layout: archive
-title: ""
+title: "Stochastic"
+subtitle: "Life outside the lab: food, writing, sports and other random variables."
 permalink: /stochastic/
-author_profile: true
 redirect_from:
   - /resume
 ---

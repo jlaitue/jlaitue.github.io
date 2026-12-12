@@ -1,25 +1,13 @@
-# main links links
+# Top navigation
 main:
-  # - title: "Publications"
-  #   url: /publications/
+  - title: "Publications"
+    url: /publications/
 
-  # - title: "Presentations"
-  #   url: /presentations/
-
-  # - title: "Projects"
-  #   url: /projects/
-  #
-  # - title: "Portfolio"
-  #   url: /portfolio/
-  #
-  # - title: "Blog Posts"
-  #   url: /year-archive/
+  - title: "News"
+    url: /#news
 
   - title: "CV"
     url: /files/CV_JulianLechuga.pdf
 
   - title: "Stochastic"
     url: /stochastic/
-
-  # - title: "Guide"
-  #   url: /markdown/

@@ -1,0 +1,17 @@
+---
+layout: default
+---
+{% include base_path %}
+<main id="main" class="wrap wrap--page{% if page.wide %} wrap--wide{% endif %}" role="main">
+  <article class="page-body">
+    {% if page.title and page.title != "" %}
+    <header class="page-header">
+      <h1 class="page-header__title">{{ page.title }}</h1>
+      {% if page.subtitle %}<p class="page-header__subtitle">{{ page.subtitle | markdownify | remove: "<p>" | remove: "</p>" }}</p>{% endif %}
+    </header>
+    {% endif %}
+    <div class="prose">
+      {{ content }}
+    </div>
+  </article>
+</main>

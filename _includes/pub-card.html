@@ -1,0 +1,48 @@
+{% include base_path %}
+{% assign p = include.pub %}
+{% assign me = site.author_highlight | default: "L. J. Lechuga López" %}
+{% capture me_html %}<strong class="me">{{ me }}</strong>{% endcapture %}
+{% assign main_link = p.project | default: p.paperurl %}
+{% if main_link and main_link != "" %}
+  {% unless main_link contains "://" %}{% assign main_link = main_link | prepend: base_path %}{% endunless %}
+{% else %}
+  {% assign main_link = nil %}
+{% endif %}
+{% assign abstract = p.content | strip %}
+
+<article class="pub-card">
+  <div class="pub-card__media">
+    {% if main_link %}<a href="{{ main_link }}" tabindex="-1" aria-hidden="true">{% endif %}
+    {% if p.image %}
+      <img src="{{ base_path }}{{ p.image }}" alt="Main figure: {{ p.title | escape }}" loading="lazy">
+    {% else %}
+      <span class="pub-card__placeholder"><span>{{ p.venue_short | split: " " | first }}</span></span>
+    {% endif %}
+    {% if main_link %}</a>{% endif %}
+  </div>
+
+  <div class="pub-card__body">
+    <span class="venue-badge">{{ p.venue_short }}</span>
+    <h3 class="pub-card__title">
+      {% if main_link %}<a href="{{ main_link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}
+    </h3>
+    <p class="pub-card__authors">{{ p.authors | replace: me, me_html }}</p>
+    <p class="pub-card__venue">{{ p.venue }}{% if p.note %} <span class="pub-card__note">({{ p.note }})</span>{% endif %}</p>
+
+    <div class="pub-card__links">
+      {% if p.project %}<a class="pill-btn pill-btn--primary pill-btn--sm" href="{{ base_path }}{{ p.project }}"><i class="fas fa-book-open" aria-hidden="true"></i> Project page</a>{% endif %}
+      {% if p.paperurl and p.paperurl != "" %}<a class="pill-btn pill-btn--sm" href="{{ p.paperurl }}"><i class="fas fa-file-pdf" aria-hidden="true"></i> Paper</a>{% endif %}
+      {% if p.arxiv %}<a class="pill-btn pill-btn--sm" href="{{ p.arxiv }}"><i class="ai ai-arxiv" aria-hidden="true"></i> arXiv</a>{% endif %}
+      {% if p.openreview %}<a class="pill-btn pill-btn--sm" href="{{ p.openreview }}"><i class="fas fa-comments" aria-hidden="true"></i> OpenReview</a>{% endif %}
+      {% if p.code %}<a class="pill-btn pill-btn--sm" href="{{ p.code }}"><i class="fab fa-github" aria-hidden="true"></i> Code</a>{% endif %}
+      {% if p.poster %}<a class="pill-btn pill-btn--sm" href="{{ p.poster }}"><i class="fas fa-image" aria-hidden="true"></i> Poster</a>{% endif %}
+    </div>
+
+    {% if abstract != "" %}
+    <details class="pub-card__abstract">
+      <summary>Abstract</summary>
+      {{ abstract | markdownify }}
+    </details>
+    {% endif %}
+  </div>
+</article>

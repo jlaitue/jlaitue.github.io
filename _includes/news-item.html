@@ -1,0 +1,8 @@
+{% assign it = include.item %}
+<li class="news__item">
+  <span class="news__date">{{ it.date }}</span>
+  <span class="news__body">
+    {% if it.tag %}<span class="tag tag--{{ it.tag | downcase }}">{{ it.tag }}</span>{% endif %}
+    {{ it.text | markdownify | remove: "<p>" | remove: "</p>" }}
+  </span>
+</li>

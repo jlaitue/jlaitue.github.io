@@ -1,0 +1,75 @@
+# News items, newest first. The homepage shows the first 5 and folds the rest.
+# date: free text shown in the date column
+# tag:  Paper | Talk | Poster | Award | Event (controls the little colored label)
+# text: markdown
+
+- date: "Sep 2026"
+  tag: Paper
+  text: >-
+    Our paper [Data-Driven Priors for Uncertainty-Aware Risk Prediction of Clinical Deterioration using Multimodal Data](/papers/medcertain/)
+    (MedCertAIn) was published in **TMLR**! Check out the [project page](/papers/medcertain/).
+
+- date: "Jul 2026"
+  tag: Poster
+  text: >-
+    Presented [Do Clinical VLMs Need Dense Visual Tokens? Probing Spatial Grounding in Radiology Report Generation](https://openreview.net/pdf?id=4OpXnUZzbg)
+    at the Mechanistic Interpretability Workshop and the Workshop on Multi-modal Foundation Models and Large Language Models for Life Sciences at **ICML** in Seoul, South Korea!
+
+- date: "Jun 2026"
+  tag: Paper
+  text: >-
+    Presented our paper [An Empirical Analysis of Calibration and Selective Prediction in Multimodal Clinical Condition Classification](https://proceedings.mlr.press/v333/lopez26a.html)
+    at [CHIL 2026](https://chil.ahli.cc/) at Seattle Children's Hospital.
+
+- date: "Jun 2026"
+  tag: Event
+  text: >-
+    Attended the [Columbia Engineering and Bloomberg Machine Learning Summer School](https://cfe.columbia.edu/content/mlss2) during a beautiful summer in NYC!
+
+- date: "Dec 2025"
+  tag: Poster
+  text: >-
+    Presented *Class-Dependent Miscalibration Severely Degrades Selective Prediction in Multimodal Clinical Prediction Models*
+    at the [Machine Learning for Health Symposium (ML4H 2025)](https://ahli.cc/ml4h/)!
+
+- date: "Jul 2025"
+  tag: Poster
+  text: >-
+    Presented our work on [Uncertainty-Aware Multimodal AI for Respiratory Shock Detection](https://drive.google.com/file/d/1VYkOLTrd-z7IqwK-hDs25J812WUl0qUo/view?usp=drive_link)
+    at [IEEE EMBC 2025](https://embc.embs.org/2025/).
+
+- date: "Jun 2025"
+  tag: Paper
+  text: >-
+    Presented [Uncertainty-Aware Foundation Models for Trustworthy Chest X-ray Report Generation](/files/CHIL_2025_PhD_poster.pdf) at the CHIL Doctoral Symposium
+    and [Uncertainty Quantification for Machine Learning in Healthcare: A Survey](https://proceedings.mlr.press/v287/lopez25a.html) at [CHIL 2025](https://chil.ahli.cc/) at UC Berkeley.
+
+- date: "May 2025"
+  tag: Poster
+  text: >-
+    Presented [Uncertainty-Aware Multimodal AI for Trustworthy Clinical Decision Support](/files/SAIL_2025_poster.pdf)
+    at [SAIL 2025](https://sail.health/event/sail-2025/) in beautiful Puerto Rico!
+
+- date: "Oct 2024"
+  tag: Award
+  text: >-
+    Finalist at the [NYUAD GradSlam](https://nyuad.nyu.edu/en/research/postdoctoral-research/grad-slam.html) with the 3-minute pitch
+    [Improving the Future of Clinical Diagnostics](https://www.youtube.com/watch?v=1rd5Gnp4zf8).
+
+- date: "Dec 2023"
+  tag: Poster
+  text: >-
+    My first official poster presentation! [Informative Priors Improve the Reliability of Multimodal Clinical Data Classification](https://arxiv.org/abs/2312.00794)
+    at ML4H in New Orleans.
+
+- date: "Jul 2023"
+  tag: Talk
+  text: >-
+    Gave a tutorial session on *Open Source in Healthcare: Industry & Academia* at the
+    [Bumblekite ML Summer School in Healthcare & Biosciences](https://www.bumblekite.co/summer-school-23), ETH Zürich.
+
+- date: "May 2023"
+  tag: Talk
+  text: >-
+    Presented [Privacy-Preserving Machine Learning for Healthcare: Open Challenges and Future Perspectives](https://link.springer.com/chapter/10.1007/978-3-031-39539-0_3)
+    at the Trustworthy ML for Healthcare Workshop at ICLR in Kigali, Rwanda.
