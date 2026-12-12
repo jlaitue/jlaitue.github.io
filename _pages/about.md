@@ -26,6 +26,7 @@ I received a double master's degree in Mathematics and Informatics Data Science 
 <!-- In 2018 I worked as a research assistant at the [Yamamoto Human Computer Interaction Laboratory](http://www2.kanazawa-it.ac.jp/yamalab/) at the Kanazawa Institute of Technology under the supervision of Dr Tomohito Yamamoto. I developed an application using augmented reality and deep learning for analyzing heartbeat sounds to create a pre-diagnostic mobile tool. -->
 
 Born and raised in Mexico, I have been privileged to live in France, Germany, Latvia, Japan, Belgium, the United Arab Emirates and the United States. All these places have given me amazing experiences, reinforcing my desire to learn about the world, science, culture and different languages. 
+
 If you stumbled upon my profile, feel free to reach out to me if you want to chat or discuss about my background or anything you are curious about. I am no expert and consider myself as a always chasing knowledge, but I have experience that may be useful for anyone navigating moving to another country, applying to gradschool, research, or life in general! 
 <!-- I speak Spanish, English and French fluently and I continue to study and improve my German and Japanese (I recently started learning Arabic :D). -->
 <!-- I strongly believe that we must strive to achieve the best version of ourselves both physically and mentally, which is the only thing we can do with the limited time we have on this Earth. -->
