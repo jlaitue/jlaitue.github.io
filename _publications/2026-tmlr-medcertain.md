@@ -8,7 +8,7 @@ pub_type: conference
 selected: true
 image: /images/publications/medcertain.jpg
 project: /papers/medcertain/
-paperurl: "https://arxiv.org/abs/2603.08459"
+paperurl: "https://openreview.net/pdf?id=L6PmexvcFY"
 openreview: "https://openreview.net/forum?id=L6PmexvcFY"
 code: "https://github.com/jlaitue/medcertain"
 ---

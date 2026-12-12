@@ -7,7 +7,7 @@ wide: true
 {% include base_path %}
 {% assign pubs = site.publications | sort: "date" | reverse %}
 
-{% assign groups = "conference|Peer-reviewed papers;workshop|Workshop papers;preprint|Preprints" | split: ";" %}
+{% assign groups = "conference|Peer-reviewed papers;workshop|Workshop papers" | split: ";" %}
 {% for g in groups %}
   {% assign key = g | split: "|" | first %}
   {% assign label = g | split: "|" | last %}
@@ -21,17 +21,3 @@ wide: true
 </section>
   {% endif %}
 {% endfor %}
-
-{% assign earlier = pubs | where: "pub_type", "earlier" %}
-{% if earlier.size > 0 %}
-<section class="pub-group">
-  <details class="earlier">
-    <summary>Earlier work (before the PhD)</summary>
-    <ul>
-      {% for pub in earlier %}
-      <li><a href="{{ pub.paperurl }}">{{ pub.title }}</a>. {{ pub.authors | replace: site.author_highlight, "<strong>L. J. Lechuga López</strong>" }}. <em>{{ pub.venue }}</em>, {{ pub.date | date: "%Y" }}.</li>
-      {% endfor %}
-    </ul>
-  </details>
-</section>
-{% endif %}

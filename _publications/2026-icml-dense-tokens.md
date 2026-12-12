@@ -5,6 +5,7 @@ venue: "Mechanistic Interpretability Workshop & Workshop on Multimodal Foundatio
 venue_short: "ICML 2026 Workshops"
 date: 2026-07-10
 pub_type: workshop
+image: /images/publications/clinical-vlm.jpg
 selected: true
 paperurl: "https://openreview.net/pdf?id=4OpXnUZzbg"
 ---

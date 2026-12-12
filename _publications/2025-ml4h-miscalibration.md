@@ -5,5 +5,6 @@ venue: "Machine Learning for Health Symposium, Findings Track (ML4H)"
 venue_short: "ML4H 2025"
 date: 2025-12-01
 pub_type: workshop
-# paperurl: "TODO: add link (OpenReview blocked automated lookup)"
+paperurl: "https://proceedings.mlr.press/v333/lopez26a.html"
+note: "preliminary version of our CHIL 2026 paper"
 ---

@@ -30,5 +30,6 @@ If you stumbled upon my profile, feel free to reach out to me if you want to cha
 <!-- I speak Spanish, English and French fluently and I continue to study and improve my German and Japanese (I recently started learning Arabic :D). -->
 <!-- I strongly believe that we must strive to achieve the best version of ourselves both physically and mentally, which is the only thing we can do with the limited time we have on this Earth. -->
 
-*"Stand on the shoulders of giants"*
+*"Standing on the shoulders of giants"*
+{: .quote}
 <!-- *“The mystery of life isn't a problem to solve, but a reality to experience.”* - Frank Herbert -->

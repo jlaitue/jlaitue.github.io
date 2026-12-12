@@ -26,10 +26,11 @@ Athletics
 * Running: 10k Paris 2022 in 41m56s, Abu Dhabi Marathon 2024 (42km) 03h24m09s
 * Swimming: 2.5k open sea race, Acapulco Mexico 2018. 01h35m
 <!-- * I love snowboarding and I am awfully scared of falling into a cliff sometimes haha -->
-* Next big goal: To have done an Ironman (at least) by the end of my Ph.D
+<!-- * Next big goal: To have done an Ironman (at least) by the end of my Ph.D -->
 
 Other stuff
 ======
+* Treasurer of the NYUAD Graduate Student Council 2026-2027
 * President of the Residents committee of Fondation Suisse, Cité Internationale Universitaire de Paris 2021-2022
 * Vice-president of the Residents committee of the Maison des étudiants suédois, Cité Internationale Universitaire de Paris 2020-2021
 * Treasurer of the Residents committee of the Fondation du Mexique, Cité Internationale Universitaire de Paris 2019-2020
