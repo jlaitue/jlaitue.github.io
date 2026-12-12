@@ -11,7 +11,7 @@ layout: default
       <img src="{{ base_path }}/images/{{ page.hero_photo | default: author.avatar }}" alt="Photo of {{ author.name }}">
     </div>
     <div class="hero__text">
-      <h1 class="hero__name">{{ page.title }}</h1>
+      <h1 class="hero__name">{{ page.hero_name | default: site.name }}</h1>
       {% if page.hero_roles %}
       <ul class="hero__roles">
         {% for role in page.hero_roles %}<li>{{ role | markdownify | remove: "<p>" | remove: "</p>" }}</li>{% endfor %}
